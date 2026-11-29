@@ -6,6 +6,6 @@
     'data': [
         'views/invoice_view.xml',
     ],
-    'installable': false,
+    'installable': False,
     'application': True,
 }
